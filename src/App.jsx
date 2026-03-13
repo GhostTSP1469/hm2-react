@@ -10,7 +10,7 @@ const App = () => {
         age: 17,
         job: "Student",
       },
-    ];
+    ]; 
   });
 
   const [form, setForm] = useState({
